@@ -77,26 +77,33 @@ This sets up DearPyGui, initializes the UI, and creates the DB if necessary.
 ### 6.1 Main Window
 Primary landing UI with menu access and log visibility.
 
-PICTURE NEEDED HERE
+<img width="1306" height="835" alt="image" src="https://github.com/user-attachments/assets/abdc91c9-0ae8-4a33-8837-6176d337c2b9" />
 
 ### 6.2 Menu Bar
 **File**
-- Import Video Files (opens file import dialog)
+- Settings
+-> Database wipe
+
+<img width="233" height="98" alt="image" src="https://github.com/user-attachments/assets/1a34dc78-757c-44da-9552-c788b59448a4" />
+
 
 **Data**
 - Create merged camera video file
 - Create aisles for store
 - Add store
-- Database wipe
+
+<img width="325" height="140" alt="image" src="https://github.com/user-attachments/assets/e86f5907-c32a-4f4f-81f8-9fa27f7d4f0f" />
 
 **View**
 - Theme selector
 
+<img width="300" height="149" alt="image" src="https://github.com/user-attachments/assets/7a361fcb-ce58-47af-9223-bc9f36d7f87b" />
+
+
 **Help**
 - Wiki/Readme
 - Delete Orphaned DB Videos
-
-PICTURE NEEDED HERE
+<img width="365" height="118" alt="image" src="https://github.com/user-attachments/assets/a18bb20f-0ad3-47c7-879b-fb7aaebd4f2e" />
 
 ### 6.3 Camera Feeds Setup (Merge Window)
 Used to select, position, and merge camera feeds.
@@ -104,8 +111,8 @@ Used to select, position, and merge camera feeds.
 - Adjust alignment (Up/Down/Left/Right)
 - Choose a store
 - Press **Done** to merge and store result in DB
+<img width="1307" height="835" alt="image" src="https://github.com/user-attachments/assets/f53e33f8-1b6a-4674-9edc-b1bf4c53a908" />
 
-PICTURE NEEDED HERE
 
 ### 6.4 Camera Zones Setup (Zone Window)
 Used to define rectangular zones/aisles for a store.
@@ -115,20 +122,21 @@ Used to define rectangular zones/aisles for a store.
 - Move/resize zones
 - Press **Done** to save zones to DB
 
-PICTURE NEEDED HERE
+<img width="1308" height="839" alt="image" src="https://github.com/user-attachments/assets/47273e3e-18af-4392-bb29-2a0e52781852" />
 
 ### 6.5 Add Store Popup
 Popup dialog under **Data → Add store**.
 - Enter store name and owner
 - Creates a store record
 
-PICTURE NEEDED HERE
+<img width="1312" height="838" alt="image" src="https://github.com/user-attachments/assets/3b64277e-43b8-4059-b9b0-79f0bca0f12d" />
 
 ### 6.6 Wipe Database Popup
 Popup dialog under **Data → Database wipe**.
 - Permanently deletes all database records
 
-PICTURE NEEDED HERE
+<img width="1305" height="837" alt="image" src="https://github.com/user-attachments/assets/5626cc15-2353-4653-85c9-83ab34f3482d" />
+
 
 ---
 
