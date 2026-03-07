@@ -51,6 +51,14 @@ StoreFlow Analytics is a desktop application built with DearPyGui that helps ana
 ---
 
 ## 4. Installation & Setup
+
+IF YOU WANT TO RUN MACOS BINARIES:
+- YOU MUST EXECUTE VIA TERMINAL (I don't want to pay 100$/year to sign for MacOS)
+
+IF YOU WANT TO RUN ON WINDOWS:
+- Double click the EXE and click Run Anyways (I pinky promise it'll be okay ;))
+
+If you want to compile yourself:
 1. Create and activate a Python virtual environment
 2. Install dependencies:
    ```bash
@@ -60,7 +68,6 @@ StoreFlow Analytics is a desktop application built with DearPyGui that helps ana
    ```bash
    python -m src.main
    ```
-
 ---
 
 ## 5. Running the Application
