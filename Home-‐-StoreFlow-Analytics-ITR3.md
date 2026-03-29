@@ -11,6 +11,7 @@ This iteration moves well beyond the earlier foundation-only version. The progra
 - Main analytics workspace for setup and visualization
 - Bottom log window for runtime messages and system feedback
 - Menu bar for data management, view options, and help/support access
+
 ![alt](https://github.com/hvpham-yorku/project-group-12-0x5572414e657264/blob/Staging/assets/wikiPics/main.png)
 ### Menu Bar
 
@@ -18,6 +19,7 @@ This iteration moves well beyond the earlier foundation-only version. The progra
 - Settings submenu
 - Database wipe option
 - Demo-data population options for testing and demonstration
+
 ![alt](https://github.com/hvpham-yorku/project-group-12-0x5572414e657264/blob/Staging/assets/wikiPics/file.png)
 
 #### Data
