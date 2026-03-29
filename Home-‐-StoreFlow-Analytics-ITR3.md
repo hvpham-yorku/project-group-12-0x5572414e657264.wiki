@@ -11,18 +11,21 @@ This iteration moves well beyond the earlier foundation-only version. The progra
 - Main analytics workspace for setup and visualization
 - Bottom log window for runtime messages and system feedback
 - Menu bar for data management, view options, and help/support access
+![alt](https://github.com/hvpham-yorku/project-group-12-0x5572414e657264/blob/Staging/assets/wikiPics/main.png)
 ### Menu Bar
 
 #### File
 - Settings submenu
 - Database wipe option
 - Demo-data population options for testing and demonstration
+![alt](https://github.com/hvpham-yorku/project-group-12-0x5572414e657264/blob/Staging/assets/wikiPics/file.png)
 
 #### Data
 - Create merged camera video file
 - Create aisles for store
 - Add store
 - Import generated sales CSVs
+![alt](https://github.com/hvpham-yorku/project-group-12-0x5572414e657264/blob/Staging/assets/wikiPics/data.png)
 
 #### View
 - Theme selection:
@@ -30,10 +33,13 @@ This iteration moves well beyond the earlier foundation-only version. The progra
   - Light
   - Default
   - Retro 
+![alt](https://github.com/hvpham-yorku/project-group-12-0x5572414e657264/blob/Staging/assets/wikiPics/view.png)
+![alt](https://github.com/hvpham-yorku/project-group-12-0x5572414e657264/blob/Staging/assets/wikiPics/light.png)
 
 #### Help
 - Open Wiki/Readme
 - Delete orphaned DB videos
+![alt](https://github.com/hvpham-yorku/project-group-12-0x5572414e657264/blob/Staging/assets/wikiPics/help.png)
 
 ### Store Management
 - Add a new store using a popup form
@@ -87,9 +93,11 @@ At the moment, the main visible custom chart type exposed in the dropdown is **P
 - View summary tables
 - Preview heatmap results inside the app
 - Play, pause, and restart rendered heatmap videos
+![alt](https://github.com/hvpham-yorku/project-group-12-0x5572414e657264/blob/Staging/assets/wikiPics/heatmap.png)
 
 ### Analytics Data Features
 Dedicated analytics subtabs with refresh controls, progress bars, and status text for:
+![alt](https://github.com/hvpham-yorku/project-group-12-0x5572414e657264/blob/Staging/assets/wikiPics/analyticsData.png)
 
 #### Customer Aisle Analytics
 - Most common gender by aisle
